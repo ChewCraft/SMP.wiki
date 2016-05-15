@@ -13,7 +13,7 @@ Q: *Where'd the Changelog go?* <br/>
 A: [Here](https://github.com/ChewCraft/Server/releases)
 
 Q: *Do you guys have a Twitter?* <br/>
-A: Of course! Check it out: [@ChewCraftServer](http://twitter.com/ChewCraftServer)
+A: Of course! Check it out: [@ChewCraftMC](http://twitter.com/ChewCraftMC)
 
 Q: *Is there a website?* <br/>
 A: Sure is: Right [here](http://chewcraft.weebly.com). It's temporary don't worry!
