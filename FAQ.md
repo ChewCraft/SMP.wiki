@@ -10,7 +10,7 @@ Q: *Do you guys have a Twitter?* <br/>
 A: Of course! Check it out: [@ChewCraftMC](http://twitter.com/ChewCraftMC)
 
 Q: *Is there a website?* <br/>
-A: Yes, but it is currently down.
+A: Yep! Link is right here: http://ChewCraft.me
 
 Q: *Where do I apply for staff?* <br/>
 A: You are no longer able to apply for staff. Sorry :/
