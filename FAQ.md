@@ -1,7 +1,7 @@
 **Frequently Asked Questions**
 
 Q: *I have found a bug, where do I report it?* <br/>
-A: You can report a bug [here](https://github.com/ChewCraft/Server/issues).
+A: You can report a bug [here](https://github.com/ChewCraft/SMP/issues).
 
 Q: *Where'd the Changelog go?* <br/>
 A: [Here](https://github.com/ChewCraft/Server/releases)
